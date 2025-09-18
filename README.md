@@ -9,3 +9,4 @@ Currently, two official plugins are available:
 "# gfe" 
 "# gfe" 
 "# gitdockerfrontend_113" 
+"# githubdockerfrontend1_113" 
